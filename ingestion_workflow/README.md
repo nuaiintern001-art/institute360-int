@@ -56,7 +56,7 @@ embedding_model_test/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/nuaiintern001-art/institute360-int/tree/main/ingestion_workflow
 ```
 
 ### 2. Navigate to the Project Folder
