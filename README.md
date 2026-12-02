@@ -1,8 +1,13 @@
 # 🚀 AI & Generative AI Projects
 
-\<p align="center">   \<b>A Collection of AI, Machine Learning, RAG, Embedding and Web Development Projects\</b> \</p>
+**A Collection of AI, Machine Learning, RAG, Embedding and Web Development Projects**
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Sentence_Transformers-000000?style=for-the-badge](https://img.shields.io/badge/Sentence_Transformers-000000?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Ollama-000000?style=for-the-badge](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" /> \</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-000000?style=for-the-badge)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ---
 
@@ -91,17 +96,17 @@ A chatbot module maintained as part of the StudentOnboard project.
 
 ## 🛠️ Technologies and Tools
 
-| Category              | Technologies                   |
-| --------------------- | ------------------------------ |
-| Programming Languages | Python, JavaScript             |
-| Backend Framework     | FastAPI                        |
-| AI and Embeddings     | Sentence Transformers, PyTorch |
-| Large Language Models | Ollama                         |
-| Vector Database       | Qdrant                         |
-| Document Processing   | PyPDF                          |
-| Frontend              | HTML, CSS, JavaScript          |
-| Database              | SQL                            |
-| Development Tools     | VS Code, Git, GitHub           |
+| Category | Technologies |
+|---|---|
+| Programming Languages | Python, JavaScript |
+| Backend Framework | FastAPI |
+| AI and Embeddings | Sentence Transformers, PyTorch |
+| Large Language Models | Ollama |
+| Vector Database | Qdrant |
+| Document Processing | PyPDF |
+| Frontend | HTML, CSS, JavaScript |
+| Database | SQL |
+| Development Tools | VS Code, Git, GitHub |
 
 ## 🎯 Learning Objectives
 
@@ -131,10 +136,8 @@ B.Tech – Artificial Intelligence and Data Science
 
 Rajalakshmi Institute of Technology
 
-\<p align="center">   \<b>✨ Learning • Building • Exploring AI\</b> \</p>
-
 ---
 
-\<p align="center">
-&#x20; \<i>Exploring practical applications of Artificial Intelligence and Generative AI through hands-on projects.\</i>
-\</p>
+**✨ Learning • Building • Exploring AI**
+
+*Exploring practical applications of Artificial Intelligence and Generative AI through hands-on projects.*
