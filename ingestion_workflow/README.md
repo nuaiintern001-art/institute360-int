@@ -80,3 +80,55 @@ python -m venv .venv
 ```
 
 ### 5
+ Install Dependencies
+pip install -r requirements.txt
+▶️ Run the Project
+Execute the Python script:
+
+python embedding_test.py
+📊 Expected Output
+Model loaded successfully.
+
+Qdrant connected successfully.
+
+Embeddings stored successfully.
+
+Embedding dimensions: 384.
+
+Semantic similarity search results displayed.
+
+Project completed successfully.
+
+🗄️ Qdrant Vector Storage
+This project uses local persistent storage through Qdrant.
+
+Implementation:
+
+client = QdrantClient(path="./qdrant_data")
+The qdrant_data folder is automatically created when the program runs.
+
+It stores the generated vectors locally, allowing the project to retain its vector database between program executions.
+
+🔄 Workflow
+Load the pre-trained embedding model.
+
+Provide the input text.
+
+Convert the text into 384-dimensional embeddings.
+
+Connect to the local Qdrant database.
+
+Store the generated embeddings.
+
+Perform semantic similarity search.
+
+Retrieve the most relevant text for the query.
+
+🎯 Conclusion
+This project demonstrates the fundamental concepts of text embedding generation, vector database storage, and semantic similarity search using Sentence Transformers and Qdrant.
+
+It provides a practical introduction to the embedding and retrieval components used in Retrieval-Augmented Generation (RAG) systems.
+
+<p align="center">
+  <b>🚀 Exploring Embeddings • Vector Databases • Semantic Search</b>
+</p>
