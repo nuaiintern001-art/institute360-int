@@ -1,17 +1,8 @@
 # 🚀 AI & Generative AI Projects
 
-\<p align="center">
-&#x20; \<b>A Collection of AI, Machine Learning, RAG, Embedding and Web Development Projects\</b>
-\</p>
+\<p align="center">   \<b>A Collection of AI, Machine Learning, RAG, Embedding and Web Development Projects\</b> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Sentence_Transformers-000000?style=for-the-badge](https://img.shields.io/badge/Sentence_Transformers-000000?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Ollama-000000?style=for-the-badge](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />
-\</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Sentence_Transformers-000000?style=for-the-badge](https://img.shields.io/badge/Sentence_Transformers-000000?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Ollama-000000?style=for-the-badge](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" /> \</p>
 
 ---
 
@@ -102,9 +93,9 @@ A chatbot module maintained as part of the StudentOnboard project.
 
 | Category              | Technologies                   |
 | --------------------- | ------------------------------ |
-| Programming Language  | Python, JavaScript             |
+| Programming Languages | Python, JavaScript             |
 | Backend Framework     | FastAPI                        |
-| AI / Embeddings       | Sentence Transformers, PyTorch |
+| AI and Embeddings     | Sentence Transformers, PyTorch |
 | Large Language Models | Ollama                         |
 | Vector Database       | Qdrant                         |
 | Document Processing   | PyPDF                          |
@@ -144,4 +135,6 @@ Rajalakshmi Institute of Technology
 
 ---
 
-\<p align="center">   \<i>Exploring practical applications of Artificial Intelligence and Generative AI through hands-on projects.\</i> \</p>
+\<p align="center">
+&#x20; \<i>Exploring practical applications of Artificial Intelligence and Generative AI through hands-on projects.\</i>
+\</p>
