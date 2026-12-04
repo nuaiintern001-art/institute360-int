@@ -800,3 +800,809 @@
         flex-basis: 45px;
     }
 }
+
+/* Premium chatbot window */
+#chatbot-window {
+    border: 1px solid rgba(101, 57, 232, 0.18);
+    box-shadow: 0 25px 80px rgba(73, 38, 184, 0.22);
+    backdrop-filter: blur(15px);
+}
+
+/* Floating chatbot button */
+#chatbot-toggle {
+    background: linear-gradient(135deg, #8055EC, #4926B8);
+    box-shadow: 0 12px 35px rgba(101, 57, 232, 0.4);
+}
+
+#chatbot-toggle:hover {
+    transform: translateY(-6px) scale(1.06);
+}
+
+/* Premium header */
+.chatbot-header {
+    background:
+        radial-gradient(circle at 85% 15%, rgba(255,255,255,.2), transparent 35%),
+        linear-gradient(125deg, #40209E, #6539E8, #9875F5);
+}
+
+/* AI Avatar */
+.chatbot-avatar {
+    box-shadow: 0 5px 20px rgba(255,255,255,.15);
+    transition: transform .3s ease;
+}
+
+.chatbot-avatar:hover {
+    transform: rotate(-8deg) scale(1.08);
+}
+
+/* Online status animation */
+.status-dot {
+    animation: i360Pulse 2s infinite;
+}
+
+@keyframes i360Pulse {
+    0%, 100% {
+        box-shadow: 0 0 0 3px rgba(255,255,255,.12);
+    }
+    50% {
+        box-shadow: 0 0 0 7px rgba(255,255,255,.04);
+    }
+}
+
+/* Welcome icon */
+.welcome-icon {
+    background: linear-gradient(135deg, #E9DEFF, #D6C5FF);
+    box-shadow: 0 12px 30px rgba(101,57,232,.16);
+    transition: transform .3s ease;
+}
+
+.welcome-icon:hover {
+    transform: translateY(-5px) rotate(4deg);
+}
+
+/* Suggested questions */
+.suggestion-btn {
+    border-radius: 17px;
+    box-shadow: 0 4px 14px rgba(101,57,232,.04);
+}
+
+.suggestion-btn:hover {
+    background: linear-gradient(110deg, #F5F0FF, #FFFFFF);
+    border-color: #9875F5;
+    transform: translateY(-3px);
+    box-shadow: 0 9px 22px rgba(101,57,232,.12);
+}
+
+/* Chat messages */
+.user-message {
+    background: linear-gradient(135deg, #8055EC, #4926B8);
+    border-radius: 18px 5px 18px 18px;
+}
+
+.bot-message {
+    border-radius: 5px 18px 18px 18px;
+    box-shadow: 0 5px 18px rgba(73,38,184,.07);
+}
+
+/* Send button */
+#chatbot-send {
+    background: linear-gradient(135deg, #8055EC, #4926B8);
+    box-shadow: 0 7px 20px rgba(101,57,232,.25);
+}
+
+#chatbot-send:hover:not(:disabled) {
+    transform: translateY(-3px) scale(1.04);
+    box-shadow: 0 10px 25px rgba(101,57,232,.35);
+}
+
+/* Input focus */
+#chatbot-input:focus {
+    border-color: #8055EC;
+    box-shadow: 0 0 0 4px rgba(101,57,232,.12);
+}
+
+/* Smooth message appearance */
+.bot-message,
+.user-message {
+    animation: i360Message .3s ease;
+}
+
+@keyframes i360Message {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Footer */
+.chatbot-footer {
+    letter-spacing: .3px;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    #chatbot-widget *,
+    #chatbot-widget *::before,
+    #chatbot-widget *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+/* =====================================================
+   PREMIUM AI CHATBOT — VISUAL REDESIGN
+   Append this section at the END of chatbot.css
+===================================================== */
+
+/* 1. Chat window refinement */
+#chatbot-window {
+    width: 540px;
+    height: min(760px, calc(100vh - 145px));
+    border: 1px solid rgba(125, 91, 220, 0.18);
+    border-radius: 28px;
+    background: #ffffff;
+    box-shadow:
+        0 30px 90px rgba(55, 32, 110, 0.20),
+        0 5px 20px rgba(55, 32, 110, 0.06);
+}
+
+/* 2. Header redesign */
+.chatbot-header {
+    min-height: 116px;
+    padding: 24px 25px;
+    background:
+        radial-gradient(
+            circle at 85% 15%,
+            rgba(255,255,255,0.25),
+            transparent 35%
+        ),
+        linear-gradient(
+            125deg,
+            #321477 0%,
+            #6035D8 48%,
+            #9167F5 100%
+        );
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+/* Header decorative glow */
+.chatbot-header::before {
+    content: "";
+    position: absolute;
+    width: 190px;
+    height: 190px;
+    right: 100px;
+    bottom: -145px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.09);
+    filter: blur(2px);
+    pointer-events: none;
+}
+
+/* 3. AI avatar */
+.chatbot-avatar {
+    width: 68px;
+    height: 68px;
+    flex-basis: 68px;
+    border-radius: 22px;
+    background: linear-gradient(
+        145deg,
+        rgba(255,255,255,0.27),
+        rgba(255,255,255,0.09)
+    );
+    border: 1px solid rgba(255,255,255,0.35);
+    box-shadow:
+        0 8px 25px rgba(30, 12, 90, 0.18),
+        inset 0 1px 1px rgba(255,255,255,0.25);
+}
+
+/* 4. Header buttons */
+.chatbot-header-actions button {
+    width: 46px;
+    height: 46px;
+    border-radius: 16px;
+    background: rgba(255,255,255,0.13);
+    border: 1px solid rgba(255,255,255,0.23);
+    backdrop-filter: blur(12px);
+}
+
+.chatbot-header-actions button:hover {
+    background: rgba(255,255,255,0.27);
+    transform: translateY(-3px);
+}
+
+/* 5. Conversation background */
+/* Supports both the class and the ID in your HTML */
+.chatbot-messages,
+#chatbot-messages {
+    background:
+        radial-gradient(
+            circle at 10% 5%,
+            rgba(226, 214, 255, 0.30),
+            transparent 35%
+        ),
+        linear-gradient(180deg, #FCFAFF, #F7F4FF);
+    padding: 26px 22px;
+    scroll-behavior: smooth;
+}
+
+/* 6. Welcome screen */
+.chatbot-welcome {
+    max-width: 400px;
+    margin: 35px auto 30px;
+    padding: 12px;
+    animation: welcomeAppear 0.6s ease both;
+}
+
+.chatbot-welcome h2 {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+    color: #38206F;
+}
+
+.chatbot-welcome p {
+    color: #827795;
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+/* Welcome icon glow */
+.welcome-icon {
+    width: 88px;
+    height: 88px;
+    border-radius: 27px;
+    background: linear-gradient(
+        145deg,
+        #E9DEFF,
+        #CBB7FF
+    );
+    color: #6235D8;
+    box-shadow:
+        0 12px 35px rgba(105, 65, 210, 0.19),
+        inset 0 1px 2px rgba(255,255,255,0.8);
+    animation: welcomeFloat 3s ease-in-out infinite;
+}
+
+/* 7. Suggestion cards */
+.chatbot-suggestions {
+    gap: 12px;
+    margin-top: 27px;
+}
+
+.suggestion-btn {
+    padding: 16px 18px;
+    border: 1px solid #E9E1FA;
+    border-radius: 17px;
+    background: rgba(255,255,255,0.88);
+    color: #51416F;
+    font-size: 13px;
+    font-weight: 550;
+    box-shadow: 0 4px 15px rgba(68, 39, 130, 0.035);
+    transition: all 0.25s ease;
+}
+
+.suggestion-btn:hover {
+    background: #F3EDFF;
+    border-color: #A98AF0;
+    color: #5429C2;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(91, 53, 185, 0.11);
+}
+
+/* 8. User messages */
+.user-message {
+    max-width: 85%;
+    padding: 15px 19px;
+    border-radius: 21px 7px 21px 21px;
+    background: linear-gradient(
+        135deg,
+        #7950ED,
+        #512BC1
+    );
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 1.8;
+    box-shadow: 0 7px 20px rgba(89, 49, 190, 0.17);
+}
+
+/* 9. AI response messages */
+.bot-message {
+    width: calc(100% - 32px);
+    max-width: calc(100% - 32px);
+    padding: 19px 20px;
+    border: 1px solid #ECE6F8;
+    border-radius: 7px 21px 21px 21px;
+    background: rgba(255,255,255,0.96);
+    color: #39304B;
+    font-size: 14px;
+    line-height: 1.85;
+    box-shadow: 0 6px 22px rgba(62, 39, 110, 0.055);
+}
+
+/* 10. AI response headings */
+.bot-message h1,
+.bot-message h2,
+.bot-message h3 {
+    color: #512BAF;
+    letter-spacing: -0.3px;
+}
+
+/* 11. AI response lists */
+.bot-message li {
+    padding-left: 4px;
+    margin-bottom: 9px;
+    line-height: 1.75;
+}
+
+.bot-message li::marker {
+    color: #7548E6;
+}
+
+/* 12. Code blocks */
+.bot-message pre {
+    border-radius: 14px;
+    border: 1px solid #44345F;
+    background: #211A35;
+    box-shadow: 0 5px 18px rgba(30, 20, 55, 0.12);
+}
+
+/* 13. Input area */
+.chatbot-input-area {
+    padding: 18px 19px;
+    gap: 12px;
+    background: #ffffff;
+    border-top: 1px solid #F0EBF9;
+}
+
+/* Input box */
+#chatbot-input {
+    min-height: 56px;
+    padding: 17px 19px;
+    border: 1.5px solid #E8E0F7;
+    border-radius: 19px;
+    background: #FAF9FE;
+    color: #30234F;
+    font-size: 14px;
+    transition: all 0.25s ease;
+}
+
+#chatbot-input:focus {
+    border-color: #8055EC;
+    background: #ffffff;
+    box-shadow:
+        0 0 0 4px rgba(128, 85, 236, 0.09),
+        0 5px 18px rgba(128, 85, 236, 0.06);
+}
+
+#chatbot-input::placeholder {
+    color: #A49AB8;
+}
+
+/* 14. Send button */
+#chatbot-send {
+    width: 58px;
+    height: 58px;
+    flex-basis: 58px;
+    border-radius: 19px;
+    background: linear-gradient(
+        140deg,
+        #8659F0,
+        #5128C0
+    );
+    box-shadow: 0 8px 22px rgba(91, 48, 190, 0.25);
+    transition: all 0.25s ease;
+}
+
+#chatbot-send:hover:not(:disabled) {
+    transform: translateY(-3px) scale(1.04);
+    box-shadow: 0 12px 28px rgba(91, 48, 190, 0.32);
+}
+
+/* 15. Footer */
+.chatbot-footer {
+    padding: 12px;
+    background: #ffffff;
+    color: #A098B1;
+    font-size: 11px;
+    letter-spacing: 0.4px;
+    border-top: 1px solid #F3EFF9;
+}
+
+/* 16. Message entrance animation */
+.user-message,
+.bot-message {
+    animation: messageEntrance 0.3s ease both;
+}
+
+@keyframes messageEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 17. Welcome animation */
+@keyframes welcomeAppear {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes welcomeFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-6px);
+    }
+}
+
+/* 18. Responsive layout */
+@media (max-width: 650px) {
+    #chatbot-window {
+        width: auto;
+        height: min(760px, calc(100dvh - 110px));
+        border-radius: 23px;
+    }
+
+    .chatbot-header {
+        min-height: 94px;
+        padding: 16px;
+    }
+
+    .chatbot-avatar {
+        width: 53px;
+        height: 53px;
+        flex-basis: 53px;
+        border-radius: 17px;
+    }
+
+    .chatbot-messages,
+    #chatbot-messages {
+        padding: 18px 14px;
+    }
+
+    .bot-message {
+        width: calc(100% - 22px);
+        max-width: calc(100% - 22px);
+        padding: 15px;
+    }
+
+    .chatbot-input-area {
+        padding: 12px;
+    }
+}
+
+/* 19. Reduce animation for accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .chatbot-widget *,
+    #chatbot-widget *,
+    #chatbot-widget *::before,
+    #chatbot-widget *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* =====================================================
+   UNIQUE AI RESPONSE DESIGN
+===================================================== */
+
+/* 1. AI response typography */
+.bot-message {
+    font-family: Inter, "Segoe UI", sans-serif;
+    font-size: 14.5px;
+    line-height: 1.9;
+    letter-spacing: 0.05px;
+    color: #39334B;
+    padding: 21px 22px;
+}
+
+/* 2. AI response label */
+.bot-message:not(.typing-indicator)::before {
+    content: "✦  AI RESPONSE";
+    display: block;
+    width: fit-content;
+    margin-bottom: 15px;
+    padding: 6px 11px;
+    border-radius: 20px;
+    background: #F1EBFF;
+    color: #6842DF;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+/* 3. Paragraph styling */
+.bot-message p {
+    margin: 12px 0;
+    line-height: 1.9;
+}
+
+/* 4. Unique section headings */
+.bot-message h1,
+.bot-message h2,
+.bot-message h3 {
+    color: #4825A8;
+    font-weight: 800;
+    letter-spacing: -0.4px;
+    line-height: 1.45;
+}
+
+.bot-message h1 {
+    font-size: 22px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #EAE2FA;
+}
+
+.bot-message h2 {
+    font-size: 18px;
+    margin-top: 23px;
+    padding: 9px 12px;
+    border-left: 3px solid #8055EC;
+    border-radius: 0 9px 9px 0;
+    background: linear-gradient(90deg, #F4EFFF, #FFFFFF);
+}
+
+.bot-message h3 {
+    font-size: 15px;
+    margin-top: 18px;
+}
+
+/* 5. Highlight important information */
+.bot-message strong {
+    color: #6335CE;
+    font-weight: 800;
+}
+
+/* 6. Elegant numbered lists */
+.bot-message ol {
+    padding-left: 27px;
+    margin: 15px 0;
+}
+
+.bot-message ol li {
+    padding-left: 5px;
+    margin-bottom: 11px;
+}
+
+.bot-message ol li::marker {
+    color: #7043DD;
+    font-weight: 800;
+    font-size: 14px;
+}
+
+/* 7. Elegant bullet lists */
+.bot-message ul {
+    padding-left: 25px;
+    margin: 14px 0;
+}
+
+.bot-message ul li {
+    padding-left: 5px;
+    margin-bottom: 9px;
+}
+
+.bot-message ul li::marker {
+    color: #8965F0;
+    font-size: 15px;
+}
+
+/* 8. Highlighted quotations */
+.bot-message blockquote {
+    margin: 17px 0;
+    padding: 13px 16px;
+    border-left: 4px solid #8055EC;
+    border-radius: 0 12px 12px 0;
+    background: #F6F2FF;
+    color: #62527E;
+    font-style: italic;
+}
+
+/* 9. Inline highlighted code */
+.bot-message :not(pre) > code {
+    padding: 4px 7px;
+    border-radius: 6px;
+    background: #F0E9FF;
+    color: #6335CE;
+    font-size: 0.9em;
+    font-weight: 600;
+}
+
+/* 10. Beautiful code blocks */
+.bot-message pre {
+    padding: 17px;
+    border-radius: 14px;
+    background: #211A35;
+    border: 1px solid #49376D;
+    box-shadow: 0 8px 22px rgba(38, 24, 72, 0.12);
+}
+
+/* 11. Attractive tables */
+.bot-message table {
+    border-radius: 11px;
+    overflow: hidden;
+    border: 1px solid #E9E1F7;
+}
+
+.bot-message th {
+    background: #EEE7FF;
+    color: #4926B8;
+    font-weight: 800;
+}
+
+.bot-message td {
+    line-height: 1.7;
+}
+
+/* 12. Links */
+.bot-message a {
+    color: #7043DD;
+    font-weight: 650;
+    text-decoration: none;
+    border-bottom: 1px solid #C9B7F5;
+}
+
+.bot-message a:hover {
+    color: #4926B8;
+    border-bottom-color: #4926B8;
+}
+
+/* 13. Response separators */
+.bot-message hr {
+    border: none;
+    height: 1px;
+    margin: 20px 0;
+    background: linear-gradient(
+        90deg,
+        #D7C7FA,
+        #F1ECFA,
+        transparent
+    );
+}
+
+/* 14. Smooth response appearance */
+.bot-message:not(.typing-indicator) {
+    animation: uniqueResponse 0.4s ease both;
+}
+
+@keyframes uniqueResponse {
+    from {
+        opacity: 0;
+        transform: translateY(9px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 15. Mobile response formatting */
+@media (max-width: 650px) {
+    .bot-message {
+        padding: 16px;
+        font-size: 13.5px;
+        line-height: 1.8;
+    }
+
+    .bot-message h1 {
+        font-size: 19px;
+    }
+
+    .bot-message h2 {
+        font-size: 16px;
+    }
+
+    .bot-message pre {
+        padding: 12px;
+    }
+}
+
+/* ===== CLEAN PREMIUM AI RESPONSE ===== */
+
+.bot-message {
+    background: #FFFFFF;
+    color: #39334A;
+    border: 1px solid #EEEAF5;
+    border-radius: 5px 18px 18px 18px;
+    padding: 20px 22px;
+    font-family: Inter, "Segoe UI", sans-serif;
+    font-size: 14px;
+    line-height: 1.85;
+    box-shadow: 0 4px 18px rgba(50, 30, 90, 0.04);
+}
+
+.bot-message p {
+    margin: 11px 0;
+    line-height: 1.9;
+}
+
+.bot-message h1,
+.bot-message h2,
+.bot-message h3 {
+    color: #5030A2;
+    font-weight: 700;
+    line-height: 1.45;
+    letter-spacing: -0.35px;
+}
+
+.bot-message h1 { font-size: 22px; }
+.bot-message h2 { font-size: 18px; margin-top: 22px; }
+.bot-message h3 { font-size: 15px; margin-top: 18px; }
+
+.bot-message strong {
+    color: #5433B0;
+    font-weight: 700;
+}
+
+.bot-message ul,
+.bot-message ol {
+    padding-left: 24px;
+    margin: 13px 0;
+}
+
+.bot-message li {
+    padding-left: 3px;
+    margin-bottom: 8px;
+    line-height: 1.8;
+}
+
+.bot-message li::marker {
+    color: #8055EC;
+}
+
+.bot-message blockquote {
+    margin: 16px 0;
+    padding: 10px 15px;
+    border-left: 3px solid #8B6BE5;
+    background: #F8F6FC;
+    color: #65577D;
+    border-radius: 0 8px 8px 0;
+}
+
+.bot-message a {
+    color: #6744C4;
+    text-underline-offset: 3px;
+}
+
+.bot-message pre {
+    border-radius: 12px;
+    background: #241D35;
+}
+
+.bot-message table {
+    font-size: 13px;
+}
+
+.bot-message th {
+    background: #F2EDFC;
+    color: #5030A2;
+}
+
+.bot-message hr {
+    border: 0;
+    border-top: 1px solid #EEEAF5;
+    margin: 18px 0;
+}
+
+@media (max-width: 650px) {
+    .bot-message {
+        padding: 16px;
+        font-size: 13.5px;
+    }
+}
